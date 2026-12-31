@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.egg-info/
+build/
+dist/
+# your data and figures (keep them out of the repo)
+data/
+*.csv
+*.xlsx

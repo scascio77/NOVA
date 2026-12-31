@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+scipy          # smoothing, peak finding, ALS baseline
+openpyxl       # .xlsx input
+# pymatgen     # optional: simulate PXRD patterns from .cif files
